@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Development - DevPortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>ShishirPortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="container text-center">
+            <h1 class="display-2 fw-bold mb-4 animate-fade-in">HTML5 Development</h1>
+            <p class="lead mb-5 animate-fade-in" style="animation-delay: 0.2s;">Building the foundation of modern web applications with semantic markup</p>
+            <div class="animate-fade-in" style="animation-delay: 0.4s;">
+                <a href="#learn-more" class="btn btn-light btn-lg shadow px-4 py-3 me-3">
+                    <i class="bi bi-book me-2"></i>Learn HTML
+                </a>
+                <a href="#examples" class="btn btn-primary btn-lg shadow px-4 py-3">
+                    <i class="bi bi-code-square me-2"></i>View Examples
+                </a>
+            </div>
+        </div>
+        
+        <!-- Floating HTML Elements -->
+        <div class="floating-elements">
+            <div class="floating-element" style="top: 20%; left: 10%;">
+                <i class="bi bi-filetype-html"></i>
+            </div>
+            <div class="floating-element" style="top: 60%; right: 15%;">
+                <i class="bi bi-tags"></i>
+            </div>
+            <div class="floating-element" style="top: 30%; right: 25%;">
+                <i class="bi bi-braces"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="container py-5" id="learn-more">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card shadow-lg border-0 rounded-4 p-5 mb-5 bg-white">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <h2 class="display-4 fw-bold mb-4 text-gradient">What is HTML5?</h2>
+                            <p class="lead mb-4">HTML5 is the latest version of the HyperText Markup Language, the standard markup language for creating web pages and web applications.</p>
+                            <p class="mb-4">It introduces new semantic elements, multimedia support, and improved accessibility features that make web development more powerful and user-friendly.</p>
+                        </div>
+                        <div class="col-lg-6 text-center">
+                            <div class="html-visual">
+                                <i class="bi bi-filetype-html"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTML Features Grid -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-tags"></i>
+                                </div>
+                                <h5 class="card-title">Semantic Elements</h5>
+                                <p class="card-text">Meaningful HTML tags like &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, and &lt;footer&gt; for better structure.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-camera-video"></i>
+                                </div>
+                                <h5 class="card-title">Multimedia Support</h5>
+                                <p class="card-text">Native support for audio and video elements without requiring plugins or external players.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-phone"></i>
+                                </div>
+                                <h5 class="card-title">Responsive Design</h5>
+                                <p class="card-text">Built-in support for responsive images and viewport meta tags for mobile optimization.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-input-cursor"></i>
+                                </div>
+                                <h5 class="card-title">Form Enhancements</h5>
+                                <p class="card-text">New input types, validation attributes, and form controls for better user experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-gear"></i>
+                                </div>
+                                <h5 class="card-title">Canvas & SVG</h5>
+                                <p class="card-text">Graphics capabilities for creating dynamic visual content and interactive elements.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-people"></i>
+                                </div>
+                                <h5 class="card-title">Accessibility</h5>
+                                <p class="card-text">Improved accessibility features with ARIA attributes and semantic markup.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HTML Structure Example -->
+                <div class="card shadow-lg border-0 rounded-4 p-5 bg-dark text-white">
+                    <h3 class="text-center mb-4">HTML5 Document Structure</h3>
+                    <div class="code-example">
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My HTML5 Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;nav&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;section&gt;
+            &lt;h1&gt;Welcome&lt;/h1&gt;
+            &lt;p&gt;This is a semantic HTML5 structure.&lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&copy; 2025 My Website&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Examples Section -->
+    <section id="examples" class="content-section">
+        <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-6 text-center">
+                    <h2 class="display-4 fw-bold">HTML Examples</h2>
+                    <p class="lead">Real-world examples of HTML5 implementation</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card example-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-form-text me-2"></i>Contact Form
+                            </h5>
+                            <p class="card-text">Modern HTML5 form with validation attributes and semantic structure.</p>
+                            <div class="code-preview">
+                                <code>&lt;form&gt;
+  &lt;input type="email" required&gt;
+  &lt;input type="tel" pattern="[0-9]{10}"&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card example-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-image me-2"></i>Responsive Images
+                            </h5>
+                            <p class="card-text">HTML5 picture element for responsive images with multiple sources.</p>
+                            <div class="code-preview">
+                                <code>&lt;picture&gt;
+  &lt;source media="(min-width: 800px)" srcset="large.jpg"&gt;
+  &lt;source media="(min-width: 400px)" srcset="medium.jpg"&gt;
+  &lt;img src="small.jpg" alt="Description"&gt;
+&lt;/picture&gt;</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">ShishirPortfolio</h5>
+                    <p>Building the future of the web, one project at a time.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fullstack.html">Full Stack</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Connect</h5>
+                    <div class="social-links">
+                        <a href="#" class="me-3" title="GitHub">
+                            <i class="bi bi-github fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="LinkedIn">
+                            <i class="bi bi-linkedin fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="Twitter">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                        <a href="#" title="Email">
+                            <i class="bi bi-envelope fs-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Designed with <i class="bi bi-heart-fill text-danger"></i> by Me</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

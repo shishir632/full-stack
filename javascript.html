@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Development - DevPortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>ShishirPortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="container text-center">
+            <h1 class="display-2 fw-bold mb-4 animate-fade-in">JavaScript Development</h1>
+            <p class="lead mb-5 animate-fade-in" style="animation-delay: 0.2s;">Bringing web pages to life with dynamic interactions and modern programming</p>
+            <div class="animate-fade-in" style="animation-delay: 0.4s;">
+                <a href="#learn-more" class="btn btn-light btn-lg shadow px-4 py-3 me-3">
+                    <i class="bi bi-book me-2"></i>Learn JavaScript
+                </a>
+                <a href="#examples" class="btn btn-primary btn-lg shadow px-4 py-3">
+                    <i class="bi bi-play-circle me-2"></i>Try Examples
+                </a>
+            </div>
+        </div>
+        
+        <!-- Floating JavaScript Elements -->
+        <div class="floating-elements">
+            <div class="floating-element" style="top: 15%; left: 8%;">
+                <i class="bi bi-filetype-js"></i>
+            </div>
+            <div class="floating-element" style="top: 70%; right: 12%;">
+                <i class="bi bi-gear"></i>
+            </div>
+            <div class="floating-element" style="top: 30%; right: 25%;">
+                <i class="bi bi-lightning"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="container py-5" id="learn-more">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card shadow-lg border-0 rounded-4 p-5 mb-5 bg-white">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <h2 class="display-4 fw-bold mb-4 text-gradient">What is JavaScript?</h2>
+                            <p class="lead mb-4">JavaScript is a versatile, high-level programming language that powers the interactive elements of modern web applications.</p>
+                            <p class="mb-4">From simple DOM manipulation to complex single-page applications, JavaScript enables dynamic content, user interactions, and modern web experiences.</p>
+                        </div>
+                        <div class="col-lg-6 text-center">
+                            <div class="javascript-visual">
+                                <i class="bi bi-filetype-js"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript Features Grid -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-window"></i>
+                                </div>
+                                <h5 class="card-title">DOM Manipulation</h5>
+                                <p class="card-text">Dynamically modify HTML elements, styles, and content in real-time.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-arrow-clockwise"></i>
+                                </div>
+                                <h5 class="card-title">Event Handling</h5>
+                                <p class="card-text">Respond to user interactions like clicks, form submissions, and keyboard input.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-arrow-repeat"></i>
+                                </div>
+                                <h5 class="card-title">Asynchronous Programming</h5>
+                                <p class="card-text">Handle API calls, file operations, and time-consuming tasks efficiently.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-collection"></i>
+                                </div>
+                                <h5 class="card-title">ES6+ Features</h5>
+                                <p class="card-text">Modern syntax including arrow functions, destructuring, and modules.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-puzzle"></i>
+                                </div>
+                                <h5 class="card-title">Frameworks & Libraries</h5>
+                                <p class="card-text">React, Vue, Angular, and other powerful development tools.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-server"></i>
+                                </div>
+                                <h5 class="card-title">Node.js</h5>
+                                <p class="card-text">Server-side JavaScript for building full-stack applications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JavaScript Example -->
+                <div class="card shadow-lg border-0 rounded-4 p-5 bg-dark text-white">
+                    <h3 class="text-center mb-4">Modern JavaScript Example</h3>
+                    <div class="code-example">
+                        <pre><code>// ES6+ Features
+const fetchData = async (url) => {
+  try {
+    const response = await fetch(url);
+    const data = await response.json();
+    return data;
+  } catch (error) {
+    console.error('Error:', error);
+  }
+};
+
+// Arrow Functions & Array Methods
+const processData = (items) => {
+  return items
+    .filter(item => item.active)
+    .map(item => ({
+      ...item,
+      processed: true
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name));
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Examples Section -->
+    <section id="examples" class="content-section">
+        <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-6 text-center">
+                    <h2 class="display-4 fw-bold">JavaScript Examples</h2>
+                    <p class="lead">Interactive demonstrations of JavaScript capabilities</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card js-demo-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-calculator me-2"></i>Counter App
+                            </h5>
+                            <p class="card-text">Simple counter with increment, decrement, and reset functionality.</p>
+                            <div class="js-demo">
+                                <div class="counter-display mb-3">
+                                    <span id="counterValue">0</span>
+                                </div>
+                                <div class="counter-controls">
+                                    <button class="btn btn-primary me-2" onclick="decrementCounter()">-</button>
+                                    <button class="btn btn-secondary me-2" onclick="resetCounter()">Reset</button>
+                                    <button class="btn btn-success" onclick="incrementCounter()">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card js-demo-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-palette me-2"></i>Color Changer
+                            </h5>
+                            <p class="card-text">Dynamic background color changes with random color generation.</p>
+                            <div class="js-demo">
+                                <div class="color-display mb-3" id="colorDisplay">
+                                    <span id="colorText">Click to change color</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="changeColor()">Change Color</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card js-demo-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-list-check me-2"></i>Todo List
+                            </h5>
+                            <p class="card-text">Simple todo list with add and remove functionality.</p>
+                            <div class="js-demo">
+                                <div class="todo-input mb-3">
+                                    <input type="text" id="todoInput" class="form-control" placeholder="Enter a task">
+                                </div>
+                                <button class="btn btn-primary mb-3" onclick="addTodo()">Add Task</button>
+                                <ul id="todoList" class="list-unstyled"></ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card js-demo-card h-100">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                <i class="bi bi-clock me-2"></i>Timer
+                            </h5>
+                            <p class="card-text">Countdown timer with start, pause, and reset controls.</p>
+                            <div class="js-demo">
+                                <div class="timer-display mb-3">
+                                    <span id="timerDisplay">00:00</span>
+                                </div>
+                                <div class="timer-controls">
+                                    <button class="btn btn-success me-2" onclick="startTimer()">Start</button>
+                                    <button class="btn btn-warning me-2" onclick="pauseTimer()">Pause</button>
+                                    <button class="btn btn-secondary" onclick="resetTimer()">Reset</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">DevPortfolio</h5>
+                    <p>Building the future of the web, one project at a time.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fullstack.html">Full Stack</a></li>
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Connect</h5>
+                    <div class="social-links">
+                        <a href="#" class="me-3" title="GitHub">
+                            <i class="bi bi-github fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="LinkedIn">
+                            <i class="bi bi-linkedin fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="Twitter">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                        <a href="#" title="Email">
+                            <i class="bi bi-envelope fs-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Demo Functions -->
+    <script>
+        // Counter functionality
+        let counter = 0;
+        
+        function incrementCounter() {
+            counter++;
+            updateCounterDisplay();
+        }
+        
+        function decrementCounter() {
+            counter--;
+            updateCounterDisplay();
+        }
+        
+        function resetCounter() {
+            counter = 0;
+            updateCounterDisplay();
+        }
+        
+        function updateCounterDisplay() {
+            document.getElementById('counterValue').textContent = counter;
+        }
+        
+        // Color changer functionality
+        function changeColor() {
+            const colors = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FFEAA7', '#DDA0DD', '#98D8C8'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.getElementById('colorDisplay').style.backgroundColor = randomColor;
+            document.getElementById('colorText').textContent = randomColor;
+        }
+        
+        // Todo list functionality
+        function addTodo() {
+            const input = document.getElementById('todoInput');
+            const todoText = input.value.trim();
+            
+            if (todoText) {
+                const todoList = document.getElementById('todoList');
+                const li = document.createElement('li');
+                li.className = 'd-flex justify-content-between align-items-center mb-2 p-2 bg-light rounded';
+                li.innerHTML = `
+                    <span>${todoText}</span>
+                    <button class="btn btn-sm btn-danger" onclick="this.parentElement.remove()">×</button>
+                `;
+                todoList.appendChild(li);
+                input.value = '';
+            }
+        }
+        
+        // Timer functionality
+        let timerInterval;
+        let timeLeft = 0;
+        let isRunning = false;
+        
+        function startTimer() {
+            if (!isRunning) {
+                if (timeLeft === 0) timeLeft = 60; // Start with 1 minute
+                isRunning = true;
+                timerInterval = setInterval(() => {
+                    timeLeft--;
+                    updateTimerDisplay();
+                    if (timeLeft <= 0) {
+                        clearInterval(timerInterval);
+                        isRunning = false;
+                        alert('Time is up!');
+                    }
+                }, 1000);
+            }
+        }
+        
+        function pauseTimer() {
+            clearInterval(timerInterval);
+            isRunning = false;
+        }
+        
+        function resetTimer() {
+            clearInterval(timerInterval);
+            isRunning = false;
+            timeLeft = 0;
+            updateTimerDisplay();
+        }
+        
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            document.getElementById('timerDisplay').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+        
+        // Allow Enter key to add todos
+        document.getElementById('todoInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                addTodo();
+            }
+        });
+    </script>
+</body>
+</html>

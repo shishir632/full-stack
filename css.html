@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Development - DevPortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>ShishirPortfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="container text-center">
+            <h1 class="display-2 fw-bold mb-4 animate-fade-in">CSS Styling</h1>
+            <p class="lead mb-5 animate-fade-in" style="animation-delay: 0.2s;">Creating beautiful, responsive, and animated web experiences</p>
+            <div class="animate-fade-in" style="animation-delay: 0.4s;">
+                <a href="#learn-more" class="btn btn-light btn-lg shadow px-4 py-3 me-3">
+                    <i class="bi bi-palette me-2"></i>Learn CSS
+                </a>
+                    <a href="#examples" class="btn btn-primary btn-lg shadow px-4 py-3">
+                    <i class="bi bi-magic me-2"></i>View Effects
+                </a>
+            </div>
+        </div>
+        
+        <!-- Floating CSS Elements -->
+        <div class="floating-elements">
+            <div class="floating-element" style="top: 15%; left: 8%;">
+                <i class="bi bi-palette"></i>
+            </div>
+            <div class="floating-element" style="top: 70%; right: 12%;">
+                <i class="bi bi-brush"></i>
+            </div>
+            <div class="floating-element" style="top: 30%; right: 25%;">
+                <i class="bi bi-droplet"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="container py-5" id="learn-more">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card shadow-lg border-0 rounded-4 p-5 mb-5 bg-white">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <h2 class="display-4 fw-bold mb-4 text-gradient">What is CSS3?</h2>
+                            <p class="lead mb-4">CSS3 is the latest evolution of Cascading Style Sheets, bringing powerful new features for creating modern, responsive web designs.</p>
+                            <p class="mb-4">From advanced layouts and animations to responsive design and modern visual effects, CSS3 transforms HTML structure into beautiful, interactive experiences.</p>
+                        </div>
+                        <div class="col-lg-6 text-center">
+                            <div class="css-visual">
+                                <i class="bi bi-palette"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Features Grid -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-grid-3x3"></i>
+                                </div>
+                                <h5 class="card-title">Flexbox & Grid</h5>
+                                <p class="card-text">Modern layout systems for creating complex, responsive designs with ease.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-play-circle"></i>
+                                </div>
+                                <h5 class="card-title">Animations</h5>
+                                <p class="card-text">Keyframe animations and transitions for smooth, engaging user interactions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-phone"></i>
+                                </div>
+                                <h5 class="card-title">Media Queries</h5>
+                                <p class="card-text">Responsive design techniques that adapt layouts to different screen sizes.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-brush"></i>
+                                </div>
+                                <h5 class="card-title">Custom Properties</h5>
+                                <p class="card-text">CSS variables for consistent theming and easier maintenance.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-shadows"></i>
+                                </div>
+                                <h5 class="card-title">Shadows & Effects</h5>
+                                <p class="card-text">Box shadows, text shadows, and filter effects for depth and visual appeal.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card h-100 feature-card">
+                            <div class="card-body p-4 text-center">
+                                <div class="feature-icon mb-3">
+                                    <i class="bi bi-gradient"></i>
+                                </div>
+                                <h5 class="card-title">Gradients</h5>
+                                <p class="card-text">Linear and radial gradients for modern, eye-catching backgrounds.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Example -->
+                <div class="card shadow-lg border-0 rounded-4 p-5 bg-dark text-white">
+                    <h3 class="text-center mb-4">CSS3 Modern Layout Example</h3>
+                    <div class="code-example">
+                        <pre><code>.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Examples Section -->
+    <section id="examples" class="content-section">
+        <div class="container py-5">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-6 text-center">
+                    <h2 class="display-4 fw-bold">CSS Effects & Animations</h2>
+                    <p class="lead">Interactive examples showcasing CSS3 capabilities</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card demo-card h-100">
+                        <div class="card-body p-4 text-center">
+                            <h5 class="card-title">
+                                <i class="bi bi-play-circle me-2"></i>Hover Effects
+                            </h5>
+                            <div class="css-demo hover-demo">
+                                <div class="demo-element">Hover Me!</div>
+                            </div>
+                            <p class="card-text mt-3">Smooth hover animations with transforms and shadows.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="card demo-card h-100">
+                        <div class="card-body p-4 text-center">
+                            <h5 class="card-title">
+                                <i class="bi bi-arrow-clockwise me-2"></i>Loading Animation
+                            </h5>
+                            <div class="css-demo loading-demo">
+                                <div class="spinner"></div>
+                            </div>
+                            <p class="card-text mt-3">CSS-only loading spinner with keyframe animations.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="card demo-card h-100">
+                        <div class="card-body p-4 text-center">
+                            <h5 class="card-title">
+                                <i class="bi bi-brush me-2"></i>Gradient Button
+                            </h5>
+                            <div class="css-demo gradient-demo">
+                                <button class="gradient-btn">Click Me!</button>
+                            </div>
+                            <p class="card-text mt-3">Beautiful gradient button with hover effects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">shishirPortfolio</h5>
+                    <p>Building the future of the web, one project at a time.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="fullstack.html">Full Stack</a></li>
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Connect</h5>
+                    <div class="social-links">
+                        <a href="#" class="me-3" title="GitHub">
+                            <i class="bi bi-github fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="LinkedIn">
+                            <i class="bi bi-linkedin fs-4"></i>
+                        </a>
+                        <a href="#" class="me-3" title="Twitter">
+                            <i class="bi bi-twitter fs-4"></i>
+                        </a>
+                        <a href="#" title="Email">
+                            <i class="bi bi-envelope fs-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 DevPortfolio. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0"><i class="bi bi-heart-fill text-danger"></i></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
